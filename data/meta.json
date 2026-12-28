@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T11:44:14Z",
-  "servers": 5077,
+  "generated_at": "2026-12-28T12:59:25Z",
+  "servers": 5011,
   "countries": 150,
   "source": "https://api.nordvpn.com/v1/servers"
 }
